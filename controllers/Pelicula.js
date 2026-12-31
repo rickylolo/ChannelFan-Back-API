@@ -90,7 +90,7 @@ const Pelicula = {
     // Eliminar la película
     const pelicula = await Peliculas.findOne({ _id: id });
     if (pelicula) {
-      await pelicula.deleteOne({ _id: pelicula._id });
+      await pelicula.deleteOne();
     }
   
     // Eliminar la referencia de la película en la colección Genero

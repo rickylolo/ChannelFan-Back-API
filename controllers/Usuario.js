@@ -154,7 +154,7 @@ getFavoriteReviews: async (req, res) => {
     const { id } = req.params
     const user = await Users.findOne({ _id: id })
     if (user) {
-      await user.deleteOne({ _id: id })
+      await user.deleteOne()
     }
     res.sendStatus(204)
   },

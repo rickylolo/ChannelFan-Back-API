@@ -78,7 +78,7 @@ const Genero = {
     const { id } = req.params
     const Genero = await Generos.findOne({ _id: id })
     if (Genero) {
-      await Genero.deleteOne(Genero._id)
+      await Genero.deleteOne()
     }
     res.sendStatus(204)
   },
